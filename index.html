@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><title>Carlbens Jovani Jean-Charles</title>
-<meta name="description" content="Portfolio de Carlbens Jovani Jean-Charles, assistant chef de projet informatique et étudiant en génie électronique : projets, compétences et parcours.">
+<html lang="fr"><head><meta charset="utf-8"><title>Carlbens Jovani Junior Jean-Charles</title>
+<meta name="description" content="Portfolio de Carlbens Jovani Junior Jean-Charles, ingénieur en électronique et assistant chef de projet informatique : projets, compétences et parcours.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Figtree:wght@400;600&display=swap">
 <style>
@@ -27,19 +27,21 @@ nav a:first-child{font-weight:600;margin-right:auto}
 @media(min-width:1280px){.intro{position:absolute;top:100px;left:0;width:58%;padding-right:0}}
 .note{color:var(--soft);font-size:15px;margin-top:10px}
 .proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 32px;margin-top:36px}
-.proj svg{display:block;width:100%;border-radius:10px;margin-bottom:18px}
+.proj img{display:block;width:100%;aspect-ratio:30/17;object-fit:cover;object-position:top;border-radius:10px;margin-bottom:18px}
+.dom4{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}@media(max-width:900px){.dom4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .proj p{margin-top:8px;color:var(--soft)}.proj .dom{color:var(--coral);font-weight:600;margin:0 0 4px}
 .skills{background:var(--coral);color:#2a0d14}
 .skills>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:32px}
 ul,ol{list-style:none;margin:0;padding:0}.skills li{padding:8px 0;border-bottom:1px solid #2a0d1455}.skills h3{margin-bottom:10px}
 .path li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:4px 32px;padding:24px 0;border-bottom:1px solid #6b3547}
 .path ol{margin-top:20px}.path p{color:var(--soft);margin-top:6px}.path li>span{color:var(--sky);font-weight:600}
-.contact{background:var(--wall);display:grid;gap:20px;justify-items:start}
+#domaines{padding-top:0}.contact{background:var(--wall);display:grid;gap:20px;justify-items:start}
 .contact img{border-radius:10px;display:block}
 .mail{font:700 clamp(21px,4vw,38px)/1.2 "Familjen Grotesk",sans-serif;overflow-wrap:anywhere}.links{display:flex;flex-wrap:wrap;gap:0 28px}.links a{text-decoration:underline}
 footer{padding:20px max(5vw,16px,calc((100vw - 1240px)/2));color:var(--soft);font-size:15px}
 @media(max-width:900px){.skills>div{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.proj{grid-template-columns:minmax(0,1fr)}.path li{grid-template-columns:minmax(0,1fr)}nav{gap:0 12px;font-size:15px}nav a:first-child{width:100%}nav a:last-child{display:none}}
+@media(max-width:600px){.proj,.dom4{grid-template-columns:minmax(0,1fr)}.path li{grid-template-columns:minmax(0,1fr)}nav{gap:0 12px;font-size:15px}nav a:first-child{width:100%}nav a:last-child{display:none}}
+@media(max-width:800px){nav a:first-child{width:100%}}
 @media(max-width:400px){.skills>div{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
@@ -61,33 +63,32 @@ footer{padding:20px max(5vw,16px,calc((100vw - 1240px)/2));color:var(--soft);fon
 <!-- fiole --><path fill="#c5dde5" opacity=".45" d="M1064 400h30v48l38 68q4 14-10 14h-86q-14 0-10-14l38-68z"/><path fill="#8fc3d6" d="M1046 480h66l20 36q4 14-10 14h-86q-14 0-10-14z"/><path fill="#fbeae1" d="M1058 392h42v10h-42z"/><circle cx="1068" cy="502" r="6" fill="#fbeae1"/><circle cx="1090" cy="492" r="4" fill="#fbeae1"/>
 </svg></header>
 <main>
-<section class="band" id="projets" hidden><h2>Projets</h2><div class="proj" id="lp"></div></section>
-<section class="band" id="domaines"><h2>Domaines</h2><div class="proj" id="ld"></div></section>
+<section class="band" id="projets" hidden><h2>Projets</h2><p class="note">Captures réalisées avec des données fictives.</p><div class="proj" id="lp"></div></section>
+<section class="band" id="domaines"><h2>Domaines</h2><div class="proj dom4" id="ld"></div></section>
 <section class="band skills" id="competences"><h2>Compétences</h2><div id="lc"></div></section>
 <section class="band path" id="parcours"><h2>Parcours</h2><ol id="lr"></ol></section>
-<section class="band contact" id="contact"><img src="photo.jpg" width="180" height="180" alt="Portrait de Carlbens Jovani Jean-Charles"><h2>Contact</h2><p data-t="dispo"></p><a class="mail" id="mail"></a><button class="btn" id="copy" type="button">Copier l’adresse</button><div class="links" id="ll"></div></section>
+<section class="band contact" id="contact"><img src="photo.jpg" width="180" height="180" alt="Portrait de Carlbens Jovani Junior Jean-Charles"><h2>Contact</h2><p data-t="dispo"></p><a class="mail" id="mail"></a><button class="btn" id="copy" type="button">Copier l’adresse</button><div class="links" id="ll"></div></section>
 </main><footer data-t="nom"></footer>
 <script>
 /* ===== VOTRE CONTENU : modifiez uniquement cette partie ===== */
 const MOI={
- nom:"Carlbens Jovani Jean-Charles",
- intro:"Assistant chef de projet informatique à l’Autorité Aéroportuaire Nationale et étudiant en génie électronique à la Faculté des Sciences de l’UEH.",
+ nom:"Carlbens Jovani Junior Jean-Charles",
+ intro:"Ingénieur en électronique et assistant chef de projet informatique à l’Autorité Aéroportuaire Nationale.",
  dispo:"Pour un projet, une opportunité ou une question, écrivez-moi. Références disponibles sur demande.",
  email:"jccarlbens@gmail.com",
  liens:[["GitHub","https://github.com/jccarlbens"]],   // pour ajouter : ,["LinkedIn","https://..."]
- // image : "circuit", "code", "graphisme", "tableau", "horaire", "paiement", "avion" ou "file"
  domaines:[
-  {image:"circuit",titre:"Électronique",texte:"Ma formation à la Faculté des Sciences depuis 2020. Je m’intéresse aussi à la physique et à la nanotechnologie."},
-  {image:"code",titre:"Programmation",texte:"C, C++, Java, Python et TypeScript, avec un intérêt particulier pour le développement d’applications Android."},
-  {image:"graphisme",titre:"Graphisme",texte:"Photoshop et Illustrator, et un stage dans l’équipe de graphisme de Graph6 – Banj en 2022."},
-  {image:"tableau",titre:"Enseignement",texte:"Cours de maths et de physique à l’ISLG à partir de décembre 2023, et formation bénévole à STARFAC."}],
+  {titre:"Électronique",texte:"Ma formation à la Faculté des Sciences de l’UEH. Je m’intéresse aussi à la physique et à la nanotechnologie."},
+  {titre:"Programmation",texte:"C, C++, Java, Python et TypeScript, avec un intérêt particulier pour le développement d’applications Android."},
+  {titre:"Graphisme",texte:"Photoshop et Illustrator, et un stage dans l’équipe de graphisme de Graph6 – Banj en 2022."},
+  {titre:"Enseignement",texte:"Cours de maths et de physique à l’ISLG à partir de décembre 2023, et formation bénévole à STARFAC."}],
  // La section Projets apparaît dès que vous ajoutez un projet, par exemple :
- // {domaine:"Programmation",image:"code",titre:"Nom du projet",texte:"Ce que vous avez fait et le résultat.",lien:""}
+ // {domaine:"Programmation",image:"projet-nom.jpg",titre:"Nom du projet",texte:"Ce que vous avez fait et le résultat.",lien:""}
  projets:[
-  {domaine:"Application web",image:"horaire",titre:"Gestion des formations de l’AAN",texte:"Une application qui remplace le suivi papier des formations de l’Autorité Aéroportuaire Nationale : demandes, sessions, participants et horaires. Première version construite à deux, avec React, TypeScript, Python (FastAPI) et PostgreSQL.",lien:"https://github.com/jccarlbens/Application-de-gestion-du-cfdc"},
-  {domaine:"Application web",image:"paiement",titre:"FDS-Pay",texte:"Une application pour payer ses frais de faculté depuis son téléphone et recevoir un reçu numérique. Projet de cours à trois, en version de démonstration, sans argent réel. J’ai construit les échéances, le paiement en plusieurs fois et les rappels par e-mail.",lien:""},
-  {domaine:"Site web",image:"avion",titre:"Site de l’aérogare Guy Malary",texte:"Une maquette de site pour le terminal domestique de Port-au-Prince : vols, services et contact, en français, anglais et créole. Réalisée en HTML, CSS et JavaScript, sans dépendance.",lien:""},
-  {domaine:"Java",image:"file",titre:"Producteur-consommateur",texte:"Une démonstration de la synchronisation des threads : deux producteurs et deux consommateurs partagent une file limitée à cinq éléments, sans conflit d’accès.",lien:"https://github.com/jccarlbens/Producteur-Consommateur-JAVA"}],
+  {domaine:"Application web",image:"projet-aan.jpg",titre:"Gestion des formations de l’AAN",texte:"Une application qui remplace le suivi papier des formations de l’Autorité Aéroportuaire Nationale : demandes, sessions, participants et horaires. Première version construite à deux, avec React, TypeScript, Python (FastAPI) et PostgreSQL.",lien:"https://github.com/jccarlbens/Application-de-gestion-du-cfdc"},
+  {domaine:"Application web",image:"projet-pay.jpg",titre:"FDS-Pay",texte:"Une application pour payer ses frais de faculté depuis son téléphone et recevoir un reçu numérique. Projet de cours à trois, en version de démonstration, sans argent réel. J’ai construit les échéances, le paiement en plusieurs fois et les rappels par e-mail.",lien:""},
+  {domaine:"Site web",image:"projet-aero.jpg",titre:"Site de l’aérogare Guy Malary",texte:"Une maquette de site pour le terminal domestique de Port-au-Prince : vols, services et contact, en français, anglais et créole. Réalisée en HTML, CSS et JavaScript, sans dépendance.",lien:""},
+  {domaine:"Java",image:"projet-java.jpg",titre:"Producteur-consommateur",texte:"Une démonstration de la synchronisation des threads : deux producteurs et deux consommateurs partagent une file limitée à cinq éléments, sans conflit d’accès.",lien:"https://github.com/jccarlbens/Producteur-Consommateur-JAVA"}],
  competences:{
   "Programmation":["C","C++","Java","Python","TypeScript"],
   "Web et données":["React","PostgreSQL"],
@@ -98,23 +99,14 @@ const MOI={
   {date:"À partir de décembre 2023",titre:"Enseignant en maths et physique",texte:"ISLG"},
   {date:"Juillet 2023",titre:"Formateur bénévole",texte:"STARFAC"},
   {date:"Avril 2022 – juin 2022",titre:"Stagiaire, équipe de graphisme",texte:"Graph6 – Banj"},
-  {date:"2020 – aujourd’hui",titre:"Études en génie électronique",texte:"Faculté des Sciences (FDS), UEH"},
+  {date:"À partir de 2020",titre:"Formation d’ingénieur en électronique",texte:"Faculté des Sciences (FDS), UEH"},
   {date:"2012 – 2019",titre:"Diplôme de fin d’études secondaires",texte:"Institution Saint-Louis de Gonzague (FIC)"}]
 };
 /* ===== Fin du contenu ===== */
 {
 const $=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
-const art={
-paiement:'<path fill="#ff8566" d="M0 0h600v340H0z"/><rect x="130" y="35" width="170" height="340" rx="22" fill="#210d18"/><path fill="#fbeae1" d="M142 62h146v278H142z"/><path fill="#1d4a63" d="M142 62h146v64H142z"/><path fill="#8fc3d6" d="M158 146h114v34H158zM158 192h114v34H158z"/><rect x="158" y="246" width="114" height="40" rx="8" fill="#ff8566"/><path fill="#fbeae1" d="M350 60h140v220l-17.500-14-17.500 14-17.500-14-17.500 14-17.500-14-17.500 14-17.500-14-17.500 14z"/><path stroke="#5b2433" stroke-width="8" d="M372 170h96M372 196h96M372 222h60"/><circle cx="420" cy="112" r="28" fill="#1d4a63"/><path fill="none" stroke="#fbeae1" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M407 113l9 9 17-19"/>',
-avion:'<path fill="#1d4a63" d="M0 0h600v340H0z"/><circle cx="480" cy="85" r="42" fill="#ffd9c4"/><path fill="#2d6580" d="M0 235q110-75 230-20t370-45v170H0z"/><path fill="#7a3448" d="M0 275h600v65H0z"/><path stroke="#fbeae1" stroke-width="6" stroke-dasharray="44 30" d="M10 308h590"/><g transform="rotate(-9 290 150)"><path fill="#ff8566" d="M118 135l-28-68h38l52 62z"/><path fill="#fbeae1" d="M112 132h270q62 4 82 32-24 24-82 24H190q-56-6-78-56z"/><path fill="#8fc3d6" d="M398 142q28 4 42 16h-42z"/><path stroke="#1d4a63" stroke-width="10" stroke-dasharray="12 14" d="M190 152h190"/><path fill="#ff8566" d="M250 168h78l-70 74h-34z"/></g>',
-horaire:'<path fill="#8fc3d6" d="M0 0h600v340H0z"/><path fill="#fbeae1" d="M80 45h440v295H80z"/><path fill="#1d4a63" d="M80 45h440v48H80z"/><path stroke="#dcb9b4" stroke-width="3" d="M168 93v247M256 93v247M344 93v247M432 93v247M80 155h440M80 217h440M80 279h440"/><path fill="#ff8566" d="M88 101h72v108H88zM264 163h72v108h-72zM440 225h72v115h-72z"/><path fill="#2d6580" d="M176 225h72v46h-72zM352 101h72v46h-72z"/><path fill="#5b2433" d="M176 101h72v46h-72zM352 225h72v115h-72z"/>',
-file:'<path fill="#5b2433" d="M0 0h600v340H0z"/><g fill="none" stroke="#fbeae1" stroke-width="7"><path d="M110 90q50 0 50 80M110 250q50 0 50-80h20M420 170h20q0-80 50-80M440 170q0 80 50 80"/></g><path fill="#210d18" d="M172 130h256v80H172z"/><path fill="#ff8566" d="M182 142h40v56h-40zM231 142h40v56h-40zM280 142h40v56h-40z"/><path fill="#6b3547" d="M329 142h40v56h-40zM378 142h40v56h-40z"/><g fill="#8fc3d6"><circle cx="90" cy="90" r="36"/><circle cx="90" cy="250" r="36"/></g><g fill="#ffd9c4"><circle cx="510" cy="90" r="36"/><circle cx="510" cy="250" r="36"/></g>',
-code:'<path fill="#1d4a63" d="M0 0h600v340H0z"/><path fill="#153648" d="M90 70h420v270H90z"/><path fill="#8fc3d6" d="M90 70h420v34H90z"/><path fill="#ff8566" d="M120 134h90v170h-90z"/><path fill="#fbeae1" d="M236 134h244v44H236zM236 198h112v106H236zM368 198h112v106H368z"/>',
-graphisme:'<path fill="#ff8566" d="M0 0h600v340H0z"/><circle cx="215" cy="170" r="105" fill="#fbeae1"/><path fill="#5b2433" d="M300 65h210v210H300z"/><path fill="#8fc3d6" d="M300 275L405 95l105 180z"/><path fill="none" stroke="#210d18" stroke-width="5" d="M110 170C110 40 320 40 320 170M110 65h210"/><path fill="#210d18" d="M100 160h20v20h-20zM310 160h20v20h-20zM100 55h20v20h-20zM310 55h20v20h-20z"/>',
-tableau:'<path fill="#8fc3d6" d="M0 0h600v340H0z"/><path fill="#e7bcb0" d="M70 35h460v260H70z"/><path fill="#1d4a63" d="M84 49h432v232H84z"/><path fill="none" stroke="#fbeae1" stroke-width="5" stroke-linecap="round" d="M130 245h220M150 260V80"/><path fill="none" stroke="#ff8566" stroke-width="7" stroke-linecap="round" d="M165 235Q245 -20 325 235"/><g fill="#fbeae1" font-family="Familjen Grotesk,sans-serif" font-size="34"><text x="375" y="125">F = ma</text><text x="375" y="185">U = RI</text></g><path fill="#a96d6c" d="M70 295h460v12H70z"/><path fill="#fbeae1" d="M400 287h50v8h-50z"/>',
-circuit:'<path fill="#5b2433" d="M0 0h600v340H0z"/><g fill="none" stroke="#ff8566" stroke-width="7"><path d="M0 125h225M0 170h130v0h95M0 260h90l45-45h90M600 125H375M600 215H470l-45-45h-50M375 215h40l60 60v65M265 0v95M335 95V45h90V0M265 340v-95M335 245v95"/></g><path fill="#210d18" d="M215 85h170v170H215z"/><path fill="#8fc3d6" d="M245 115h110v110H245z"/><g fill="#fbeae1"><circle cx="90" cy="170" r="12"/><circle cx="500" cy="125" r="12"/><circle cx="475" cy="275" r="12"/><circle cx="90" cy="260" r="12"/></g>'};
 document.querySelectorAll('[data-t]').forEach(n=>n.textContent=MOI[n.dataset.t]);
-const cartes=l=>l.map(p=>`<article><svg viewBox="0 0 600 340" aria-hidden="true">${art[p.image]||art.code}</svg>${p.domaine?`<p class="dom">${e(p.domaine)}</p>`:''}<h3>${e(p.titre)}</h3><p>${e(p.texte)}</p>${p.lien?`<p><a href="${e(p.lien)}">Voir le projet</a></p>`:''}</article>`).join('');
+const cartes=l=>l.map(p=>`<article>${p.image?`<img src="${e(p.image)}" alt="Capture d’écran : ${e(p.titre)}" loading="lazy">`:''}${p.domaine?`<p class="dom">${e(p.domaine)}</p>`:''}<h3>${e(p.titre)}</h3><p>${e(p.texte)}</p>${p.lien?`<p><a href="${e(p.lien)}">Voir le projet</a></p>`:''}</article>`).join('');
 $('ld').innerHTML=cartes(MOI.domaines);$('lp').innerHTML=cartes(MOI.projets);$('projets').hidden=!MOI.projets.length;
 $('lc').innerHTML=Object.entries(MOI.competences).map(([t,l])=>`<div><h3>${e(t)}</h3><ul>${l.map(x=>`<li>${e(x)}</li>`).join('')}</ul></div>`).join('');
 $('lr').innerHTML=MOI.parcours.map(p=>`<li><span>${e(p.date)}</span><div><h3>${e(p.titre)}</h3><p>${e(p.texte)}</p></div></li>`).join('');
