@@ -80,7 +80,7 @@ const MOI={
  domaines:[
   {titre:"Électronique",texte:"Ma formation à la Faculté des Sciences de l’UEH. Je m’intéresse aussi à la physique et à la nanotechnologie."},
   {titre:"Programmation",texte:"C, C++, Java, Python et TypeScript, avec un intérêt particulier pour le développement d’applications Android."},
-  {titre:"Cybersécurité",texte:"Nmap, Ubuntu Linux et ligne de commande. Formation Cisco Networking Academy, avec un badge sur Credly."},
+  {titre:"Cybersécurité",texte:"Nmap, Ubuntu Linux et ligne de commande. Badge Cisco « Introduction to Cybersecurity »."},
   {titre:"Graphisme",texte:"Photoshop et Illustrator, et un stage dans l’équipe de graphisme de Graph6 – Banj en 2022."},
   {titre:"Enseignement",texte:"Cours de maths et de physique à l’ISLG à partir de décembre 2023, et formation bénévole à STARFAC."}],
  // La section Projets apparaît dès que vous ajoutez un projet, par exemple :
@@ -102,6 +102,7 @@ const MOI={
   {date:"Juillet 2023",titre:"Formateur bénévole",texte:"STARFAC"},
   {date:"Avril 2022 – juin 2022",titre:"Stagiaire, équipe de graphisme",texte:"Graph6 – Banj"},
   {date:"À partir de 2020",titre:"Formation d’ingénieur en électronique",texte:"Faculté des Sciences (FDS), UEH"},
+  {date:"Badge Cisco",titre:"Introduction to Cybersecurity",texte:"Cisco Networking Academy : vulnérabilités, détection des menaces et défense",lien:"https://www.credly.com/badges/182ee5fe-5ce1-406f-9a34-f3e15306d793",libelle:"Vérifier le badge sur Credly"},
   {date:"2012 – 2019",titre:"Diplôme de fin d’études secondaires",texte:"Institution Saint-Louis de Gonzague (FIC)"}]
 };
 /* ===== Fin du contenu ===== */
@@ -111,7 +112,7 @@ document.querySelectorAll('[data-t]').forEach(n=>n.textContent=MOI[n.dataset.t])
 const cartes=l=>l.map(p=>`<article>${p.image?`<img src="${e(p.image)}" alt="Capture d’écran : ${e(p.titre)}" loading="lazy">`:''}${p.domaine?`<p class="dom">${e(p.domaine)}</p>`:''}<h3>${e(p.titre)}</h3><p>${e(p.texte)}</p>${p.lien?`<p><a href="${e(p.lien)}">Voir le projet</a></p>`:''}</article>`).join('');
 $('ld').innerHTML=cartes(MOI.domaines);$('lp').innerHTML=cartes(MOI.projets);$('projets').hidden=!MOI.projets.length;
 $('lc').innerHTML=Object.entries(MOI.competences).map(([t,l])=>`<div><h3>${e(t)}</h3><ul>${l.map(x=>`<li>${e(x)}</li>`).join('')}</ul></div>`).join('');
-$('lr').innerHTML=MOI.parcours.map(p=>`<li><span>${e(p.date)}</span><div><h3>${e(p.titre)}</h3><p>${e(p.texte)}</p></div></li>`).join('');
+$('lr').innerHTML=MOI.parcours.map(p=>`<li><span>${e(p.date)}</span><div><h3>${e(p.titre)}</h3><p>${e(p.texte)}</p>${p.lien?`<p><a href="${e(p.lien)}">${e(p.libelle||'En savoir plus')}</a></p>`:''}</div></li>`).join('');
 $('ll').innerHTML=MOI.liens.map(([t,u])=>`<a href="${e(u)}">${e(t)}</a>`).join('');
 $('mail').textContent=MOI.email;$('mail').href='mailto:'+MOI.email;
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(MOI.email);$('copy').textContent='Adresse copiée'}catch{$('copy').textContent='Sélectionnez l’adresse ci-dessus'}};
